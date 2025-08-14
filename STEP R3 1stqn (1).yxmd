@@ -1,0 +1,2447 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2025.1" RunE2="T">
+  <Nodes>
+    <Node ToolID="6">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File RecordLimit="" SearchSubDirs="False" FileFormat="0" OutputFileName="">C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv</File>
+          <FormatSpecificOptions>
+            <HeaderRow>True</HeaderRow>
+            <IgnoreErrors>False</IgnoreErrors>
+            <AllowShareWrite>False</AllowShareWrite>
+            <ImportLine>1</ImportLine>
+            <FieldLen>254</FieldLen>
+            <SingleThreadRead>False</SingleThreadRead>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <Delimeter>,</Delimeter>
+            <QuoteRecordBreak>False</QuoteRecordBreak>
+            <CodePage>28591</CodePage>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Field_1" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_2" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_3" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_4" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_5" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_6" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_7" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_8" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_9" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_10" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_11" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_12" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_13" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_14" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_15" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_16" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_17" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_18" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_19" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_20" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_21" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_22" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_23" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_24" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_25" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_26" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_27" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_28" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_29" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_30" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_31" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_32" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_33" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_34" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_35" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_36" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_37" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_38" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_39" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_40" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_41" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_42" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_43" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_44" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_45" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_46" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_47" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_48" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_49" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_50" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_51" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_52" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_53" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_54" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_55" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_56" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_57" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_58" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_59" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_60" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_61" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_62" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_63" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_64" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_65" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_66" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_67" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_68" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Field_69" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="8">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="174" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File RecordLimit="" SearchSubDirs="False" FileFormat="0" OutputFileName="">C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv</File>
+          <FormatSpecificOptions>
+            <HeaderRow>True</HeaderRow>
+            <IgnoreErrors>False</IgnoreErrors>
+            <AllowShareWrite>False</AllowShareWrite>
+            <ImportLine>1</ImportLine>
+            <FieldLen>254</FieldLen>
+            <SingleThreadRead>False</SingleThreadRead>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <Delimeter>,</Delimeter>
+            <QuoteRecordBreak>False</QuoteRecordBreak>
+            <CodePage>28591</CodePage>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Field_1" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_2" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_3" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_4" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_5" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_6" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_7" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_8" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_9" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_10" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_11" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_12" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_13" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_14" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_15" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_16" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_17" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_18" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_19" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_20" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_21" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_22" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_23" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_24" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_25" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_26" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_27" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_28" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_29" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_30" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_31" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_32" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_33" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_34" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_35" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_36" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_37" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_38" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_39" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_40" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_41" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_42" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_43" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_44" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_45" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_46" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_47" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_48" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_49" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_50" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_51" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_52" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_53" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_54" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_55" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_56" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_57" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_58" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_59" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_60" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_61" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_62" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_63" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_64" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_65" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_66" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_67" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_68" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Field_69" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="9">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="318" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File RecordLimit="" SearchSubDirs="False" FileFormat="0" OutputFileName="">C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv</File>
+          <FormatSpecificOptions>
+            <HeaderRow>True</HeaderRow>
+            <IgnoreErrors>False</IgnoreErrors>
+            <AllowShareWrite>False</AllowShareWrite>
+            <ImportLine>1</ImportLine>
+            <FieldLen>254</FieldLen>
+            <SingleThreadRead>False</SingleThreadRead>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <Delimeter>,</Delimeter>
+            <QuoteRecordBreak>False</QuoteRecordBreak>
+            <CodePage>28591</CodePage>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Country Name" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Country Code" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Indicator Name" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Indicator Code" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1960" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1961" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1962" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1963" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1964" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1965" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1966" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1967" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1968" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1969" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1970" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1971" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1972" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1973" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1974" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1975" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1976" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1977" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1978" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1979" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1980" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1981" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1982" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1983" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1984" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1985" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1986" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1987" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1988" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1989" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1990" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1991" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1992" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1993" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1994" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1995" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1996" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1997" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1998" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="1999" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="2000" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="2001" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="2002" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="2003" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="2004" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="2005" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="2006" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="2007" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="2008" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="2009" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="2010" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="2011" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="2012" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="2013" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="2014" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="2015" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="2016" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="2017" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="2018" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="2019" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="2020" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="2021" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="2022" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="2023" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="2024" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="10">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="438" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File RecordLimit="" SearchSubDirs="False" FileFormat="0" OutputFileName="">C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv</File>
+          <FormatSpecificOptions>
+            <HeaderRow>True</HeaderRow>
+            <IgnoreErrors>False</IgnoreErrors>
+            <AllowShareWrite>False</AllowShareWrite>
+            <ImportLine>1</ImportLine>
+            <FieldLen>254</FieldLen>
+            <SingleThreadRead>False</SingleThreadRead>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <Delimeter>,</Delimeter>
+            <QuoteRecordBreak>False</QuoteRecordBreak>
+            <CodePage>28591</CodePage>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Field_1" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_2" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_3" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_4" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_5" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_6" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_7" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_8" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_9" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_10" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_11" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_12" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_13" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_14" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_15" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_16" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_17" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_18" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_19" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_20" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_21" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_22" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_23" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_24" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_25" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_26" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_27" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_28" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_29" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_30" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_31" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_32" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_33" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_34" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_35" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_36" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_37" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_38" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_39" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_40" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_41" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_42" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_43" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_44" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_45" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_46" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_47" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_48" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_49" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_50" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_51" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_52" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_53" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_54" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_55" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_56" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_57" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_58" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_59" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_60" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_61" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_62" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_63" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_64" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_65" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_66" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_67" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_68" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+            <Field name="Field_69" size="254" source="File: C:\Users\91984\Downloads\API_SP.POP.TOTL_DS2_en_csv_v2_38144.csv" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="11">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="570" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File RecordLimit="" SearchSubDirs="False" FileFormat="0" OutputFileName="">C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv</File>
+          <FormatSpecificOptions>
+            <HeaderRow>True</HeaderRow>
+            <IgnoreErrors>False</IgnoreErrors>
+            <AllowShareWrite>False</AllowShareWrite>
+            <ImportLine>1</ImportLine>
+            <FieldLen>254</FieldLen>
+            <SingleThreadRead>False</SingleThreadRead>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <Delimeter>,</Delimeter>
+            <QuoteRecordBreak>False</QuoteRecordBreak>
+            <CodePage>28591</CodePage>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Field_1" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_2" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_3" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_4" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_5" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_6" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_7" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_8" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_9" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_10" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_11" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_12" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_13" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_14" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_15" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_16" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_17" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_18" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_19" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_20" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_21" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_22" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_23" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_24" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_25" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_26" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_27" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_28" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_29" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_30" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_31" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_32" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_33" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_34" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_35" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_36" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_37" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_38" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_39" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_40" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_41" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_42" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_43" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_44" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_45" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_46" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_47" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_48" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_49" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_50" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_51" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_52" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_53" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_54" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_55" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_56" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_57" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_58" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_59" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_60" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_61" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_62" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_63" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_64" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_65" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_66" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_67" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_68" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+            <Field name="Field_69" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.PCAP.CD_DS2_en_csv_v2_122367.csv" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="20">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sample.Sample">
+        <Position x="162" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>Skip</Mode>
+          <N>1</N>
+          <GroupFields orderChanged="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Skip 1st 1 rows</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSample" />
+    </Node>
+    <Node ToolID="21">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DynamicRename.DynamicRename">
+        <Position x="318" y="66" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <RenameMode>FirstRow</RenameMode>
+          <Fields orderChanged="False">
+            <Field name="Field_1" />
+            <Field name="Field_2" />
+            <Field name="Field_3" />
+            <Field name="Field_4" />
+            <Field name="Field_5" />
+            <Field name="Field_6" />
+            <Field name="Field_7" />
+            <Field name="Field_8" />
+            <Field name="Field_9" />
+            <Field name="Field_10" />
+            <Field name="Field_11" />
+            <Field name="Field_12" />
+            <Field name="Field_13" />
+            <Field name="Field_14" />
+            <Field name="Field_15" />
+            <Field name="Field_16" />
+            <Field name="Field_17" />
+            <Field name="Field_18" />
+            <Field name="Field_19" />
+            <Field name="Field_20" />
+            <Field name="Field_21" />
+            <Field name="Field_22" />
+            <Field name="Field_23" />
+            <Field name="Field_24" />
+            <Field name="Field_25" />
+            <Field name="Field_26" />
+            <Field name="Field_27" />
+            <Field name="Field_28" />
+            <Field name="Field_29" />
+            <Field name="Field_30" />
+            <Field name="Field_31" />
+            <Field name="Field_32" />
+            <Field name="Field_33" />
+            <Field name="Field_34" />
+            <Field name="Field_35" />
+            <Field name="Field_36" />
+            <Field name="Field_37" />
+            <Field name="Field_38" />
+            <Field name="Field_39" />
+            <Field name="Field_40" />
+            <Field name="Field_41" />
+            <Field name="Field_42" />
+            <Field name="Field_43" />
+            <Field name="Field_44" />
+            <Field name="Field_45" />
+            <Field name="Field_46" />
+            <Field name="Field_47" />
+            <Field name="Field_48" />
+            <Field name="Field_49" />
+            <Field name="Field_50" />
+            <Field name="Field_51" />
+            <Field name="Field_52" />
+            <Field name="Field_53" />
+            <Field name="Field_54" />
+            <Field name="Field_55" />
+            <Field name="Field_56" />
+            <Field name="Field_57" />
+            <Field name="Field_58" />
+            <Field name="Field_59" />
+            <Field name="Field_60" />
+            <Field name="Field_61" />
+            <Field name="Field_62" />
+            <Field name="Field_63" />
+            <Field name="Field_64" />
+            <Field name="Field_65" />
+            <Field name="Field_66" />
+            <Field name="Field_67" />
+            <Field name="Field_68" />
+            <Field name="Field_69" />
+            <Field name="*Unknown" />
+          </Fields>
+          <Expression />
+          <FirstRow>
+            <OnError>Warn</OnError>
+          </FirstRow>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Country Name" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Country Code" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Indicator Name" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="Indicator Code" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1960" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1961" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1962" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1963" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1964" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1965" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1966" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1967" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1968" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1969" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1970" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1971" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1972" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1973" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1974" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1975" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1976" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1977" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1978" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1979" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1980" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1981" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1982" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1983" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1984" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1985" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1986" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1987" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1988" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1989" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1990" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1991" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1992" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1993" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1994" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1995" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1996" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1997" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1998" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="1999" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="2000" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="2001" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="2002" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="2003" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="2004" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="2005" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="2006" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="2007" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="2008" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="2009" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="2010" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="2011" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="2012" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="2013" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="2014" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="2015" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="2016" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="2017" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="2018" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="2019" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="2020" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="2021" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="2022" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="2023" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+            <Field name="2024" size="254" source="File: C:\Users\91984\Downloads\API_NV.AGR.TOTL.ZS_DS2_en_csv_v2_21645.csv" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDynamicRename" />
+    </Node>
+    <Node ToolID="22">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sample.Sample">
+        <Position x="198" y="174" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>Skip</Mode>
+          <N>1</N>
+          <GroupFields orderChanged="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Skip 1st 1 rows</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSample" />
+    </Node>
+    <Node ToolID="23">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DynamicRename.DynamicRename">
+        <Position x="318" y="186" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <RenameMode>FirstRow</RenameMode>
+          <Fields orderChanged="False">
+            <Field name="Field_1" />
+            <Field name="Field_2" />
+            <Field name="Field_3" />
+            <Field name="Field_4" />
+            <Field name="Field_5" />
+            <Field name="Field_6" />
+            <Field name="Field_7" />
+            <Field name="Field_8" />
+            <Field name="Field_9" />
+            <Field name="Field_10" />
+            <Field name="Field_11" />
+            <Field name="Field_12" />
+            <Field name="Field_13" />
+            <Field name="Field_14" />
+            <Field name="Field_15" />
+            <Field name="Field_16" />
+            <Field name="Field_17" />
+            <Field name="Field_18" />
+            <Field name="Field_19" />
+            <Field name="Field_20" />
+            <Field name="Field_21" />
+            <Field name="Field_22" />
+            <Field name="Field_23" />
+            <Field name="Field_24" />
+            <Field name="Field_25" />
+            <Field name="Field_26" />
+            <Field name="Field_27" />
+            <Field name="Field_28" />
+            <Field name="Field_29" />
+            <Field name="Field_30" />
+            <Field name="Field_31" />
+            <Field name="Field_32" />
+            <Field name="Field_33" />
+            <Field name="Field_34" />
+            <Field name="Field_35" />
+            <Field name="Field_36" />
+            <Field name="Field_37" />
+            <Field name="Field_38" />
+            <Field name="Field_39" />
+            <Field name="Field_40" />
+            <Field name="Field_41" />
+            <Field name="Field_42" />
+            <Field name="Field_43" />
+            <Field name="Field_44" />
+            <Field name="Field_45" />
+            <Field name="Field_46" />
+            <Field name="Field_47" />
+            <Field name="Field_48" />
+            <Field name="Field_49" />
+            <Field name="Field_50" />
+            <Field name="Field_51" />
+            <Field name="Field_52" />
+            <Field name="Field_53" />
+            <Field name="Field_54" />
+            <Field name="Field_55" />
+            <Field name="Field_56" />
+            <Field name="Field_57" />
+            <Field name="Field_58" />
+            <Field name="Field_59" />
+            <Field name="Field_60" />
+            <Field name="Field_61" />
+            <Field name="Field_62" />
+            <Field name="Field_63" />
+            <Field name="Field_64" />
+            <Field name="Field_65" />
+            <Field name="Field_66" />
+            <Field name="Field_67" />
+            <Field name="Field_68" />
+            <Field name="Field_69" />
+            <Field name="*Unknown" />
+          </Fields>
+          <Expression />
+          <FirstRow>
+            <OnError>Warn</OnError>
+          </FirstRow>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Country Name" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Country Code" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Indicator Name" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Indicator Code" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1960" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1961" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1962" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1963" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1964" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1965" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1966" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1967" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1968" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1969" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1970" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1971" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1972" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1973" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1974" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1975" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1976" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1977" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1978" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1979" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1980" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1981" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1982" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1983" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1984" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1985" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1986" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1987" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1988" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1989" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1990" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1991" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1992" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1993" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1994" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1995" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1996" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1997" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1998" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1999" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2000" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2001" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2002" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2003" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2004" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2005" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2006" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2007" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2008" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2009" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2010" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2011" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2012" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2013" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2014" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2015" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2016" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2017" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2018" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2019" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2020" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2021" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2022" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2023" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2024" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDynamicRename" />
+    </Node>
+    <Node ToolID="24">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DynamicRename.DynamicRename">
+        <Position x="306" y="330" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <RenameMode>FirstRow</RenameMode>
+          <Fields orderChanged="False">
+            <Field name="Field_1" />
+            <Field name="Field_2" />
+            <Field name="Field_3" />
+            <Field name="Field_4" />
+            <Field name="Field_5" />
+            <Field name="Field_6" />
+            <Field name="Field_7" />
+            <Field name="Field_8" />
+            <Field name="Field_9" />
+            <Field name="Field_10" />
+            <Field name="Field_11" />
+            <Field name="Field_12" />
+            <Field name="Field_13" />
+            <Field name="Field_14" />
+            <Field name="Field_15" />
+            <Field name="Field_16" />
+            <Field name="Field_17" />
+            <Field name="Field_18" />
+            <Field name="Field_19" />
+            <Field name="Field_20" />
+            <Field name="Field_21" />
+            <Field name="Field_22" />
+            <Field name="Field_23" />
+            <Field name="Field_24" />
+            <Field name="Field_25" />
+            <Field name="Field_26" />
+            <Field name="Field_27" />
+            <Field name="Field_28" />
+            <Field name="Field_29" />
+            <Field name="Field_30" />
+            <Field name="Field_31" />
+            <Field name="Field_32" />
+            <Field name="Field_33" />
+            <Field name="Field_34" />
+            <Field name="Field_35" />
+            <Field name="Field_36" />
+            <Field name="Field_37" />
+            <Field name="Field_38" />
+            <Field name="Field_39" />
+            <Field name="Field_40" />
+            <Field name="Field_41" />
+            <Field name="Field_42" />
+            <Field name="Field_43" />
+            <Field name="Field_44" />
+            <Field name="Field_45" />
+            <Field name="Field_46" />
+            <Field name="Field_47" />
+            <Field name="Field_48" />
+            <Field name="Field_49" />
+            <Field name="Field_50" />
+            <Field name="Field_51" />
+            <Field name="Field_52" />
+            <Field name="Field_53" />
+            <Field name="Field_54" />
+            <Field name="Field_55" />
+            <Field name="Field_56" />
+            <Field name="Field_57" />
+            <Field name="Field_58" />
+            <Field name="Field_59" />
+            <Field name="Field_60" />
+            <Field name="Field_61" />
+            <Field name="Field_62" />
+            <Field name="Field_63" />
+            <Field name="Field_64" />
+            <Field name="Field_65" />
+            <Field name="Field_66" />
+            <Field name="Field_67" />
+            <Field name="Field_68" />
+            <Field name="Field_69" />
+            <Field name="*Unknown" />
+          </Fields>
+          <Expression />
+          <FirstRow>
+            <OnError>Warn</OnError>
+          </FirstRow>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Field_70" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_2" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_3" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_4" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_5" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_6" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_7" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_8" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_9" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_10" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_11" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_12" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_13" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_14" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_15" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_16" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_17" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_18" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_19" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_20" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_21" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_22" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_23" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_24" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_25" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_26" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_27" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_28" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_29" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_30" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_31" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_32" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_33" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_34" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_35" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_36" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_37" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_38" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_39" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_40" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_41" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_42" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_43" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_44" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_45" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_46" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_47" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_48" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_49" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_50" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_51" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_52" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_53" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_54" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_55" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_56" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_57" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_58" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_59" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_60" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_61" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_62" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_63" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_64" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_65" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_66" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_67" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_68" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+            <Field name="Field_70_69" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.MKTP.CD_DS2_en_csv_v2_122379.csv" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDynamicRename" />
+    </Node>
+    <Node ToolID="25">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sample.Sample">
+        <Position x="186" y="318" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>Skip</Mode>
+          <N>1</N>
+          <GroupFields orderChanged="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Skip 1st 1 rows</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSample" />
+    </Node>
+    <Node ToolID="26">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sample.Sample">
+        <Position x="198" y="438" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>Skip</Mode>
+          <N>1</N>
+          <GroupFields orderChanged="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Skip 1st 1 rows</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSample" />
+    </Node>
+    <Node ToolID="27">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DynamicRename.DynamicRename">
+        <Position x="318" y="438" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <RenameMode>FirstRow</RenameMode>
+          <Fields orderChanged="False">
+            <Field name="Field_1" />
+            <Field name="Field_2" />
+            <Field name="Field_3" />
+            <Field name="Field_4" />
+            <Field name="Field_5" />
+            <Field name="Field_6" />
+            <Field name="Field_7" />
+            <Field name="Field_8" />
+            <Field name="Field_9" />
+            <Field name="Field_10" />
+            <Field name="Field_11" />
+            <Field name="Field_12" />
+            <Field name="Field_13" />
+            <Field name="Field_14" />
+            <Field name="Field_15" />
+            <Field name="Field_16" />
+            <Field name="Field_17" />
+            <Field name="Field_18" />
+            <Field name="Field_19" />
+            <Field name="Field_20" />
+            <Field name="Field_21" />
+            <Field name="Field_22" />
+            <Field name="Field_23" />
+            <Field name="Field_24" />
+            <Field name="Field_25" />
+            <Field name="Field_26" />
+            <Field name="Field_27" />
+            <Field name="Field_28" />
+            <Field name="Field_29" />
+            <Field name="Field_30" />
+            <Field name="Field_31" />
+            <Field name="Field_32" />
+            <Field name="Field_33" />
+            <Field name="Field_34" />
+            <Field name="Field_35" />
+            <Field name="Field_36" />
+            <Field name="Field_37" />
+            <Field name="Field_38" />
+            <Field name="Field_39" />
+            <Field name="Field_40" />
+            <Field name="Field_41" />
+            <Field name="Field_42" />
+            <Field name="Field_43" />
+            <Field name="Field_44" />
+            <Field name="Field_45" />
+            <Field name="Field_46" />
+            <Field name="Field_47" />
+            <Field name="Field_48" />
+            <Field name="Field_49" />
+            <Field name="Field_50" />
+            <Field name="Field_51" />
+            <Field name="Field_52" />
+            <Field name="Field_53" />
+            <Field name="Field_54" />
+            <Field name="Field_55" />
+            <Field name="Field_56" />
+            <Field name="Field_57" />
+            <Field name="Field_58" />
+            <Field name="Field_59" />
+            <Field name="Field_60" />
+            <Field name="Field_61" />
+            <Field name="Field_62" />
+            <Field name="Field_63" />
+            <Field name="Field_64" />
+            <Field name="Field_65" />
+            <Field name="Field_66" />
+            <Field name="Field_67" />
+            <Field name="Field_68" />
+            <Field name="Field_69" />
+            <Field name="*Unknown" />
+          </Fields>
+          <Expression />
+          <FirstRow>
+            <OnError>Warn</OnError>
+          </FirstRow>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Country Name" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Country Code" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Indicator Name" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Indicator Code" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1960" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1961" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1962" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1963" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1964" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1965" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1966" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1967" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1968" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1969" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1970" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1971" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1972" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1973" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1974" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1975" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1976" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1977" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1978" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1979" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1980" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1981" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1982" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1983" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1984" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1985" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1986" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1987" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1988" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1989" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1990" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1991" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1992" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1993" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1994" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1995" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1996" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1997" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1998" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1999" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2000" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2001" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2002" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2003" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2004" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2005" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2006" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2007" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2008" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2009" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2010" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2011" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2012" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2013" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2014" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2015" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2016" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2017" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2018" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2019" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2020" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2021" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2022" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2023" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2024" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDynamicRename" />
+    </Node>
+    <Node ToolID="28">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sample.Sample">
+        <Position x="186" y="570" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>Skip</Mode>
+          <N>1</N>
+          <GroupFields orderChanged="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Skip 1st 1 rows</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSample" />
+    </Node>
+    <Node ToolID="29">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DynamicRename.DynamicRename">
+        <Position x="306" y="570" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <RenameMode>FirstRow</RenameMode>
+          <Fields orderChanged="False">
+            <Field name="Field_1" />
+            <Field name="Field_2" />
+            <Field name="Field_3" />
+            <Field name="Field_4" />
+            <Field name="Field_5" />
+            <Field name="Field_6" />
+            <Field name="Field_7" />
+            <Field name="Field_8" />
+            <Field name="Field_9" />
+            <Field name="Field_10" />
+            <Field name="Field_11" />
+            <Field name="Field_12" />
+            <Field name="Field_13" />
+            <Field name="Field_14" />
+            <Field name="Field_15" />
+            <Field name="Field_16" />
+            <Field name="Field_17" />
+            <Field name="Field_18" />
+            <Field name="Field_19" />
+            <Field name="Field_20" />
+            <Field name="Field_21" />
+            <Field name="Field_22" />
+            <Field name="Field_23" />
+            <Field name="Field_24" />
+            <Field name="Field_25" />
+            <Field name="Field_26" />
+            <Field name="Field_27" />
+            <Field name="Field_28" />
+            <Field name="Field_29" />
+            <Field name="Field_30" />
+            <Field name="Field_31" />
+            <Field name="Field_32" />
+            <Field name="Field_33" />
+            <Field name="Field_34" />
+            <Field name="Field_35" />
+            <Field name="Field_36" />
+            <Field name="Field_37" />
+            <Field name="Field_38" />
+            <Field name="Field_39" />
+            <Field name="Field_40" />
+            <Field name="Field_41" />
+            <Field name="Field_42" />
+            <Field name="Field_43" />
+            <Field name="Field_44" />
+            <Field name="Field_45" />
+            <Field name="Field_46" />
+            <Field name="Field_47" />
+            <Field name="Field_48" />
+            <Field name="Field_49" />
+            <Field name="Field_50" />
+            <Field name="Field_51" />
+            <Field name="Field_52" />
+            <Field name="Field_53" />
+            <Field name="Field_54" />
+            <Field name="Field_55" />
+            <Field name="Field_56" />
+            <Field name="Field_57" />
+            <Field name="Field_58" />
+            <Field name="Field_59" />
+            <Field name="Field_60" />
+            <Field name="Field_61" />
+            <Field name="Field_62" />
+            <Field name="Field_63" />
+            <Field name="Field_64" />
+            <Field name="Field_65" />
+            <Field name="Field_66" />
+            <Field name="Field_67" />
+            <Field name="Field_68" />
+            <Field name="Field_69" />
+            <Field name="*Unknown" />
+          </Fields>
+          <Expression />
+          <FirstRow>
+            <OnError>Warn</OnError>
+          </FirstRow>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Country Name" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Country Code" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Indicator Name" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="Indicator Code" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1960" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1961" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1962" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1963" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1964" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1965" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1966" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1967" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1968" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1969" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1970" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1971" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1972" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1973" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1974" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1975" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1976" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1977" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1978" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1979" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1980" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1981" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1982" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1983" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1984" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1985" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1986" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1987" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1988" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1989" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1990" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1991" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1992" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1993" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1994" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1995" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1996" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1997" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1998" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="1999" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2000" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2001" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2002" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2003" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2004" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2005" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2006" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2007" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2008" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2009" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2010" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2011" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2012" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2013" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2014" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2015" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2016" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2017" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2018" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2019" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2020" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2021" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2022" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2023" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+            <Field name="2024" size="254" source="File: C:\Users\91984\Downloads\API_NY.GDP.DEFL.KD.ZG_DS2_en_csv_v2_37873.csv" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDynamicRename" />
+    </Node>
+    <Node ToolID="30">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+        <Position x="702" y="210" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ByName_ErrorMode>Warning</ByName_ErrorMode>
+          <ByName_OutputMode>All</ByName_OutputMode>
+          <Mode>ByName</Mode>
+          <SetOutputOrder value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+    </Node>
+    <Node ToolID="33">
+      <GuiSettings>
+        <Position x="834" y="210" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Value name="Check Box (135)">False</Value>
+          <Value name="Check Box (136)">True</Value>
+          <Value name="List Box (11)">"Country Name","Country Code","Indicator Name","Indicator Code","1960","1961","1962","1963","1964","1965","1966","1967","1968","1969","1970","1971","1972","1973","1974","1975","1976","1977","1978","1979","1980","1981","1982","1983","1984","1985","1986","1987","1988","1989","1990","1991","1992","1993","1994","1995","1996","1997","1998","1999","2000","2001","2002","2003","2004","2005","2006","2007","2008","2009","2010","2011","2012","2013","2014","2015","2016","2017","2018","2019","2020","2021","2022","2023","2024"</Value>
+          <Value name="Check Box (84)">False</Value>
+          <Value name="Check Box (117)">False</Value>
+          <Value name="Check Box (15)">True</Value>
+          <Value name="Check Box (109)">False</Value>
+          <Value name="Check Box (122)">False</Value>
+          <Value name="Check Box (53)">False</Value>
+          <Value name="Check Box (58)">False</Value>
+          <Value name="Check Box (70)">False</Value>
+          <Value name="Check Box (77)">False</Value>
+          <Value name="Drop Down (81)">upper</Value>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings Macro="Cleanse.yxmc" />
+    </Node>
+    <Node ToolID="36">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="954" y="210" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="1960" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1961" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1962" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1963" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1964" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1965" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1966" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1967" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1968" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1969" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1970" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1971" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1972" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1973" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1974" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1975" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1976" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1977" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1978" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1979" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1980" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1981" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1982" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1983" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1984" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1985" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1986" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1987" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1988" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1989" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1990" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1991" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1992" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1993" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1994" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1995" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1996" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1997" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1998" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="1999" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="2000" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="2001" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="2002" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="2003" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="2004" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="2005" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="2006" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="2007" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="2008" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="2009" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="2010" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="2011" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="2012" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="2013" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="2014" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="2015" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="2016" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="2017" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="2018" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="2019" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="2020" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="2021" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="2022" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="2023" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="2024" selected="True" type="FixedDecimal" size="254.2" />
+            <SelectField field="Field_70" selected="False" />
+            <SelectField field="Field_70_2" selected="False" />
+            <SelectField field="Field_70_3" selected="False" />
+            <SelectField field="Field_70_4" selected="False" />
+            <SelectField field="Field_70_5" selected="False" />
+            <SelectField field="Field_70_6" selected="False" />
+            <SelectField field="Field_70_7" selected="False" />
+            <SelectField field="Field_70_8" selected="False" />
+            <SelectField field="Field_70_9" selected="False" />
+            <SelectField field="Field_70_10" selected="False" />
+            <SelectField field="Field_70_11" selected="False" />
+            <SelectField field="Field_70_12" selected="False" />
+            <SelectField field="Field_70_13" selected="False" />
+            <SelectField field="Field_70_14" selected="False" />
+            <SelectField field="Field_70_15" selected="False" />
+            <SelectField field="Field_70_16" selected="False" />
+            <SelectField field="Field_70_17" selected="False" />
+            <SelectField field="Field_70_18" selected="False" />
+            <SelectField field="Field_70_19" selected="False" />
+            <SelectField field="Field_70_20" selected="False" />
+            <SelectField field="Field_70_21" selected="False" />
+            <SelectField field="Field_70_22" selected="False" />
+            <SelectField field="Field_70_23" selected="False" />
+            <SelectField field="Field_70_24" selected="False" />
+            <SelectField field="Field_70_25" selected="False" />
+            <SelectField field="Field_70_26" selected="False" />
+            <SelectField field="Field_70_27" selected="False" />
+            <SelectField field="Field_70_28" selected="False" />
+            <SelectField field="Field_70_29" selected="False" />
+            <SelectField field="Field_70_30" selected="False" />
+            <SelectField field="Field_70_31" selected="False" />
+            <SelectField field="Field_70_32" selected="False" />
+            <SelectField field="Field_70_33" selected="False" />
+            <SelectField field="Field_70_34" selected="False" />
+            <SelectField field="Field_70_35" selected="False" />
+            <SelectField field="Field_70_36" selected="False" />
+            <SelectField field="Field_70_37" selected="False" />
+            <SelectField field="Field_70_38" selected="False" />
+            <SelectField field="Field_70_39" selected="False" />
+            <SelectField field="Field_70_40" selected="False" />
+            <SelectField field="Field_70_41" selected="False" />
+            <SelectField field="Field_70_42" selected="False" />
+            <SelectField field="Field_70_43" selected="False" />
+            <SelectField field="Field_70_44" selected="False" />
+            <SelectField field="Field_70_45" selected="False" />
+            <SelectField field="Field_70_46" selected="False" />
+            <SelectField field="Field_70_47" selected="False" />
+            <SelectField field="Field_70_48" selected="False" />
+            <SelectField field="Field_70_49" selected="False" />
+            <SelectField field="Field_70_50" selected="False" />
+            <SelectField field="Field_70_51" selected="False" />
+            <SelectField field="Field_70_52" selected="False" />
+            <SelectField field="Field_70_53" selected="False" />
+            <SelectField field="Field_70_54" selected="False" />
+            <SelectField field="Field_70_55" selected="False" />
+            <SelectField field="Field_70_56" selected="False" />
+            <SelectField field="Field_70_57" selected="False" />
+            <SelectField field="Field_70_58" selected="False" />
+            <SelectField field="Field_70_59" selected="False" />
+            <SelectField field="Field_70_60" selected="False" />
+            <SelectField field="Field_70_61" selected="False" />
+            <SelectField field="Field_70_62" selected="False" />
+            <SelectField field="Field_70_63" selected="False" />
+            <SelectField field="Field_70_64" selected="False" />
+            <SelectField field="Field_70_65" selected="False" />
+            <SelectField field="Field_70_66" selected="False" />
+            <SelectField field="Field_70_67" selected="False" />
+            <SelectField field="Field_70_68" selected="False" />
+            <SelectField field="Field_70_69" selected="False" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="38">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Transpose.Transpose">
+        <Position x="1050" y="210" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ErrorWarn>Warn</ErrorWarn>
+          <KeyFields>
+            <Field field="Country Name" />
+            <Field field="Country Code" />
+            <Field field="Indicator Name" />
+            <Field field="Indicator Code" />
+          </KeyFields>
+          <DataFields>
+            <Field field="Country Name" selected="False" />
+            <Field field="Country Code" selected="False" />
+            <Field field="Indicator Name" selected="False" />
+            <Field field="Indicator Code" selected="False" />
+            <Field field="1960" selected="True" />
+            <Field field="1961" selected="True" />
+            <Field field="1962" selected="True" />
+            <Field field="1963" selected="True" />
+            <Field field="1964" selected="True" />
+            <Field field="1965" selected="True" />
+            <Field field="1966" selected="True" />
+            <Field field="1967" selected="True" />
+            <Field field="1968" selected="True" />
+            <Field field="1969" selected="True" />
+            <Field field="1970" selected="True" />
+            <Field field="1971" selected="True" />
+            <Field field="1972" selected="True" />
+            <Field field="1973" selected="True" />
+            <Field field="1974" selected="True" />
+            <Field field="1975" selected="True" />
+            <Field field="1976" selected="True" />
+            <Field field="1977" selected="True" />
+            <Field field="1978" selected="True" />
+            <Field field="1979" selected="True" />
+            <Field field="1980" selected="True" />
+            <Field field="1981" selected="True" />
+            <Field field="1982" selected="True" />
+            <Field field="1983" selected="True" />
+            <Field field="1984" selected="True" />
+            <Field field="1985" selected="True" />
+            <Field field="1986" selected="True" />
+            <Field field="1987" selected="True" />
+            <Field field="1988" selected="True" />
+            <Field field="1989" selected="True" />
+            <Field field="1990" selected="True" />
+            <Field field="1991" selected="True" />
+            <Field field="1992" selected="True" />
+            <Field field="1993" selected="True" />
+            <Field field="1994" selected="True" />
+            <Field field="1995" selected="True" />
+            <Field field="1996" selected="True" />
+            <Field field="1997" selected="True" />
+            <Field field="1998" selected="True" />
+            <Field field="1999" selected="True" />
+            <Field field="2000" selected="True" />
+            <Field field="2001" selected="True" />
+            <Field field="2002" selected="True" />
+            <Field field="2003" selected="True" />
+            <Field field="2004" selected="True" />
+            <Field field="2005" selected="True" />
+            <Field field="2006" selected="True" />
+            <Field field="2007" selected="True" />
+            <Field field="2008" selected="True" />
+            <Field field="2009" selected="True" />
+            <Field field="2010" selected="True" />
+            <Field field="2011" selected="True" />
+            <Field field="2012" selected="True" />
+            <Field field="2013" selected="True" />
+            <Field field="2014" selected="True" />
+            <Field field="2015" selected="True" />
+            <Field field="2016" selected="True" />
+            <Field field="2017" selected="True" />
+            <Field field="2018" selected="True" />
+            <Field field="2019" selected="True" />
+            <Field field="2020" selected="True" />
+            <Field field="2021" selected="True" />
+            <Field field="2022" selected="True" />
+            <Field field="2023" selected="True" />
+            <Field field="2024" selected="True" />
+            <Field field="*Unknown" selected="True" />
+          </DataFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTranspose" />
+    </Node>
+    <Node ToolID="40">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1182" y="210" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Name" selected="True" rename="Year" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="41">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="1422" y="210" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="Country Name" action="GroupBy" rename="Country Name" />
+            <SummarizeField field="Country Code" action="GroupBy" rename="Country Code" />
+            <SummarizeField field="Indicator Name" action="GroupBy" rename="Indicator Name" />
+            <SummarizeField field="Indicator Code" action="GroupBy" rename="Indicator Code" />
+            <SummarizeField field="Value" action="Avg" rename="Avg_Value" />
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="44">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="1230" y="342" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="Country Name" />
+            <Field field="Country Code" />
+            <Field field="Indicator Name" />
+            <Field field="Indicator Code" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="Country Name" />
+            <Field field="Country Code" />
+            <Field field="Indicator Name" />
+            <Field field="Indicator Code" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_Country Name" selected="False" rename="Right_Country Name" input="Right_" />
+                <SelectField field="Right_Country Code" selected="False" rename="Right_Country Code" input="Right_" />
+                <SelectField field="Right_Indicator Name" selected="False" rename="Right_Indicator Name" input="Right_" />
+                <SelectField field="Right_Indicator Code" selected="False" rename="Right_Indicator Code" input="Right_" />
+                <SelectField field="Right_Avg_Value" selected="True" input="Right_" type="FixedDecimal" size="254.2" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="46">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1350" y="342" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="IF ISNULL([Value]) THEN [Avg_Value] ELSE [Value] ENDIF" field="Value" size="254.2" type="FixedDecimal" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[Value = IF ISNULL([Value]) THEN [Avg_Value] ELSE [Value] ENDIF
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="47">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1482" y="342" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Avg_Value" selected="False" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="48">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.CrossTab.CrossTab">
+        <Position x="1626" y="342" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <GroupFields>
+            <Field field="Country Name" />
+            <Field field="Country Code" />
+            <Field field="Indicator Name" />
+            <Field field="Indicator Code" />
+          </GroupFields>
+          <HeaderField field="Year" />
+          <DataField field="Value" />
+          <Methods>
+            <Method method="First" />
+          </Methods>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Country Name" size="254" source="CrossTab:Group:First:" type="V_WString" />
+            <Field name="Country Code" size="254" source="CrossTab:Group:First:" type="V_WString" />
+            <Field name="Indicator Name" size="254" source="CrossTab:Group:First:" type="V_WString" />
+            <Field name="Indicator Code" size="254" source="CrossTab:Group:First:" type="V_WString" />
+            <Field name="1960" scale="2" size="254" source="CrossTab:Header:Year:1960:First:" type="FixedDecimal" />
+            <Field name="1961" scale="2" size="254" source="CrossTab:Header:Year:1961:First:" type="FixedDecimal" />
+            <Field name="1962" scale="2" size="254" source="CrossTab:Header:Year:1962:First:" type="FixedDecimal" />
+            <Field name="1963" scale="2" size="254" source="CrossTab:Header:Year:1963:First:" type="FixedDecimal" />
+            <Field name="1964" scale="2" size="254" source="CrossTab:Header:Year:1964:First:" type="FixedDecimal" />
+            <Field name="1965" scale="2" size="254" source="CrossTab:Header:Year:1965:First:" type="FixedDecimal" />
+            <Field name="1966" scale="2" size="254" source="CrossTab:Header:Year:1966:First:" type="FixedDecimal" />
+            <Field name="1967" scale="2" size="254" source="CrossTab:Header:Year:1967:First:" type="FixedDecimal" />
+            <Field name="1968" scale="2" size="254" source="CrossTab:Header:Year:1968:First:" type="FixedDecimal" />
+            <Field name="1969" scale="2" size="254" source="CrossTab:Header:Year:1969:First:" type="FixedDecimal" />
+            <Field name="1970" scale="2" size="254" source="CrossTab:Header:Year:1970:First:" type="FixedDecimal" />
+            <Field name="1971" scale="2" size="254" source="CrossTab:Header:Year:1971:First:" type="FixedDecimal" />
+            <Field name="1972" scale="2" size="254" source="CrossTab:Header:Year:1972:First:" type="FixedDecimal" />
+            <Field name="1973" scale="2" size="254" source="CrossTab:Header:Year:1973:First:" type="FixedDecimal" />
+            <Field name="1974" scale="2" size="254" source="CrossTab:Header:Year:1974:First:" type="FixedDecimal" />
+            <Field name="1975" scale="2" size="254" source="CrossTab:Header:Year:1975:First:" type="FixedDecimal" />
+            <Field name="1976" scale="2" size="254" source="CrossTab:Header:Year:1976:First:" type="FixedDecimal" />
+            <Field name="1977" scale="2" size="254" source="CrossTab:Header:Year:1977:First:" type="FixedDecimal" />
+            <Field name="1978" scale="2" size="254" source="CrossTab:Header:Year:1978:First:" type="FixedDecimal" />
+            <Field name="1979" scale="2" size="254" source="CrossTab:Header:Year:1979:First:" type="FixedDecimal" />
+            <Field name="1980" scale="2" size="254" source="CrossTab:Header:Year:1980:First:" type="FixedDecimal" />
+            <Field name="1981" scale="2" size="254" source="CrossTab:Header:Year:1981:First:" type="FixedDecimal" />
+            <Field name="1982" scale="2" size="254" source="CrossTab:Header:Year:1982:First:" type="FixedDecimal" />
+            <Field name="1983" scale="2" size="254" source="CrossTab:Header:Year:1983:First:" type="FixedDecimal" />
+            <Field name="1984" scale="2" size="254" source="CrossTab:Header:Year:1984:First:" type="FixedDecimal" />
+            <Field name="1985" scale="2" size="254" source="CrossTab:Header:Year:1985:First:" type="FixedDecimal" />
+            <Field name="1986" scale="2" size="254" source="CrossTab:Header:Year:1986:First:" type="FixedDecimal" />
+            <Field name="1987" scale="2" size="254" source="CrossTab:Header:Year:1987:First:" type="FixedDecimal" />
+            <Field name="1988" scale="2" size="254" source="CrossTab:Header:Year:1988:First:" type="FixedDecimal" />
+            <Field name="1989" scale="2" size="254" source="CrossTab:Header:Year:1989:First:" type="FixedDecimal" />
+            <Field name="1990" scale="2" size="254" source="CrossTab:Header:Year:1990:First:" type="FixedDecimal" />
+            <Field name="1991" scale="2" size="254" source="CrossTab:Header:Year:1991:First:" type="FixedDecimal" />
+            <Field name="1992" scale="2" size="254" source="CrossTab:Header:Year:1992:First:" type="FixedDecimal" />
+            <Field name="1993" scale="2" size="254" source="CrossTab:Header:Year:1993:First:" type="FixedDecimal" />
+            <Field name="1994" scale="2" size="254" source="CrossTab:Header:Year:1994:First:" type="FixedDecimal" />
+            <Field name="1995" scale="2" size="254" source="CrossTab:Header:Year:1995:First:" type="FixedDecimal" />
+            <Field name="1996" scale="2" size="254" source="CrossTab:Header:Year:1996:First:" type="FixedDecimal" />
+            <Field name="1997" scale="2" size="254" source="CrossTab:Header:Year:1997:First:" type="FixedDecimal" />
+            <Field name="1998" scale="2" size="254" source="CrossTab:Header:Year:1998:First:" type="FixedDecimal" />
+            <Field name="1999" scale="2" size="254" source="CrossTab:Header:Year:1999:First:" type="FixedDecimal" />
+            <Field name="2000" scale="2" size="254" source="CrossTab:Header:Year:2000:First:" type="FixedDecimal" />
+            <Field name="2001" scale="2" size="254" source="CrossTab:Header:Year:2001:First:" type="FixedDecimal" />
+            <Field name="2002" scale="2" size="254" source="CrossTab:Header:Year:2002:First:" type="FixedDecimal" />
+            <Field name="2003" scale="2" size="254" source="CrossTab:Header:Year:2003:First:" type="FixedDecimal" />
+            <Field name="2004" scale="2" size="254" source="CrossTab:Header:Year:2004:First:" type="FixedDecimal" />
+            <Field name="2005" scale="2" size="254" source="CrossTab:Header:Year:2005:First:" type="FixedDecimal" />
+            <Field name="2006" scale="2" size="254" source="CrossTab:Header:Year:2006:First:" type="FixedDecimal" />
+            <Field name="2007" scale="2" size="254" source="CrossTab:Header:Year:2007:First:" type="FixedDecimal" />
+            <Field name="2008" scale="2" size="254" source="CrossTab:Header:Year:2008:First:" type="FixedDecimal" />
+            <Field name="2009" scale="2" size="254" source="CrossTab:Header:Year:2009:First:" type="FixedDecimal" />
+            <Field name="2010" scale="2" size="254" source="CrossTab:Header:Year:2010:First:" type="FixedDecimal" />
+            <Field name="2011" scale="2" size="254" source="CrossTab:Header:Year:2011:First:" type="FixedDecimal" />
+            <Field name="2012" scale="2" size="254" source="CrossTab:Header:Year:2012:First:" type="FixedDecimal" />
+            <Field name="2013" scale="2" size="254" source="CrossTab:Header:Year:2013:First:" type="FixedDecimal" />
+            <Field name="2014" scale="2" size="254" source="CrossTab:Header:Year:2014:First:" type="FixedDecimal" />
+            <Field name="2015" scale="2" size="254" source="CrossTab:Header:Year:2015:First:" type="FixedDecimal" />
+            <Field name="2016" scale="2" size="254" source="CrossTab:Header:Year:2016:First:" type="FixedDecimal" />
+            <Field name="2017" scale="2" size="254" source="CrossTab:Header:Year:2017:First:" type="FixedDecimal" />
+            <Field name="2018" scale="2" size="254" source="CrossTab:Header:Year:2018:First:" type="FixedDecimal" />
+            <Field name="2019" scale="2" size="254" source="CrossTab:Header:Year:2019:First:" type="FixedDecimal" />
+            <Field name="2020" scale="2" size="254" source="CrossTab:Header:Year:2020:First:" type="FixedDecimal" />
+            <Field name="2021" scale="2" size="254" source="CrossTab:Header:Year:2021:First:" type="FixedDecimal" />
+            <Field name="2022" scale="2" size="254" source="CrossTab:Header:Year:2022:First:" type="FixedDecimal" />
+            <Field name="2023" scale="2" size="254" source="CrossTab:Header:Year:2023:First:" type="FixedDecimal" />
+            <Field name="2024" scale="2" size="254" source="CrossTab:Header:Year:2024:First:" type="FixedDecimal" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxCrossTab" />
+    </Node>
+    <Node ToolID="49">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+        <Position x="1770" y="342" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SortInfo locale="1033">
+            <Field field="Country Name" order="Ascending" />
+          </SortInfo>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Country Name - Ascending</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+    </Node>
+    <Node ToolID="53">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="546" y="630" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File RecordLimit="" SearchSubDirs="False" FileFormat="0" OutputFileName="">C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv</File>
+          <FormatSpecificOptions>
+            <HeaderRow>True</HeaderRow>
+            <IgnoreErrors>False</IgnoreErrors>
+            <AllowShareWrite>False</AllowShareWrite>
+            <ImportLine>1</ImportLine>
+            <FieldLen>254</FieldLen>
+            <SingleThreadRead>False</SingleThreadRead>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <Delimeter>,</Delimeter>
+            <QuoteRecordBreak>False</QuoteRecordBreak>
+            <CodePage>28591</CodePage>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Country Name" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="Country Code" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="Indicator Name" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="Indicator Code" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1960" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1961" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1962" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1963" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1964" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1965" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1966" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1967" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1968" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1969" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1970" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1971" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1972" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1973" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1974" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1975" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1976" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1977" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1978" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1979" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1980" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1981" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1982" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1983" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1984" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1985" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1986" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1987" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1988" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1989" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1990" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1991" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1992" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1993" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1994" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1995" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1996" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1997" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1998" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="1999" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="2000" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="2001" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="2002" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="2003" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="2004" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="2005" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="2006" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="2007" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="2008" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="2009" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="2010" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="2011" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="2012" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="2013" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="2014" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="2015" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="2016" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="2017" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="2018" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="2019" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="2020" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="2021" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="2022" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="2023" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+            <Field name="2024" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.MANF.CD_DS2_en_csv_v2_30566.csv.csv" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="54">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="546" y="774" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File RecordLimit="" SearchSubDirs="False" FileFormat="0" OutputFileName="">C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv</File>
+          <FormatSpecificOptions>
+            <HeaderRow>True</HeaderRow>
+            <IgnoreErrors>False</IgnoreErrors>
+            <AllowShareWrite>False</AllowShareWrite>
+            <ImportLine>1</ImportLine>
+            <FieldLen>254</FieldLen>
+            <SingleThreadRead>False</SingleThreadRead>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <Delimeter>,</Delimeter>
+            <QuoteRecordBreak>False</QuoteRecordBreak>
+            <CodePage>28591</CodePage>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Country Name" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="Country Code" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="Indicator Name" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="Indicator Code" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1960" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1961" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1962" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1963" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1964" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1965" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1966" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1967" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1968" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1969" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1970" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1971" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1972" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1973" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1974" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1975" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1976" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1977" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1978" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1979" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1980" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1981" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1982" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1983" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1984" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1985" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1986" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1987" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1988" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1989" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1990" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1991" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1992" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1993" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1994" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1995" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1996" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1997" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1998" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="1999" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="2000" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="2001" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="2002" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="2003" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="2004" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="2005" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="2006" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="2007" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="2008" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="2009" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="2010" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="2011" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="2012" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="2013" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="2014" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="2015" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="2016" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="2017" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="2018" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="2019" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="2020" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="2021" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="2022" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="2023" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+            <Field name="2024" size="254" source="File: C:\Users\91984\Desktop\API_NV.IND.TOTL.CD_DS2_en_csv_v2_23965.csv.csv" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="57">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sample.Sample">
+        <Position x="1890" y="342" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>Skip</Mode>
+          <N>1</N>
+          <GroupFields orderChanged="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Skip 1st 1 rows</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSample" />
+    </Node>
+    <Node ToolID="58">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1986" y="342" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Field_70" selected="False" />
+            <SelectField field="Field_70_2" selected="False" />
+            <SelectField field="Field_70_3" selected="False" />
+            <SelectField field="Field_70_4" selected="False" />
+            <SelectField field="Field_70_5" selected="False" />
+            <SelectField field="Field_70_6" selected="False" />
+            <SelectField field="Field_70_7" selected="False" />
+            <SelectField field="Field_70_8" selected="False" />
+            <SelectField field="Field_70_9" selected="False" />
+            <SelectField field="Field_70_10" selected="False" />
+            <SelectField field="Field_70_11" selected="False" />
+            <SelectField field="Field_70_12" selected="False" />
+            <SelectField field="Field_70_13" selected="False" />
+            <SelectField field="Field_70_14" selected="False" />
+            <SelectField field="Field_70_15" selected="False" />
+            <SelectField field="Field_70_16" selected="False" />
+            <SelectField field="Field_70_17" selected="False" />
+            <SelectField field="Field_70_18" selected="False" />
+            <SelectField field="Field_70_19" selected="False" />
+            <SelectField field="Field_70_20" selected="False" />
+            <SelectField field="Field_70_21" selected="False" />
+            <SelectField field="Field_70_22" selected="False" />
+            <SelectField field="Field_70_23" selected="False" />
+            <SelectField field="Field_70_24" selected="False" />
+            <SelectField field="Field_70_25" selected="False" />
+            <SelectField field="Field_70_26" selected="False" />
+            <SelectField field="Field_70_27" selected="False" />
+            <SelectField field="Field_70_28" selected="False" />
+            <SelectField field="Field_70_29" selected="False" />
+            <SelectField field="Field_70_30" selected="False" />
+            <SelectField field="Field_70_31" selected="False" />
+            <SelectField field="Field_70_32" selected="False" />
+            <SelectField field="Field_70_33" selected="False" />
+            <SelectField field="Field_70_34" selected="False" />
+            <SelectField field="Field_70_35" selected="False" />
+            <SelectField field="Field_70_36" selected="False" />
+            <SelectField field="Field_70_37" selected="False" />
+            <SelectField field="Field_70_38" selected="False" />
+            <SelectField field="Field_70_39" selected="False" />
+            <SelectField field="Field_70_40" selected="False" />
+            <SelectField field="Field_70_41" selected="False" />
+            <SelectField field="Field_70_42" selected="False" />
+            <SelectField field="Field_70_43" selected="False" />
+            <SelectField field="Field_70_44" selected="False" />
+            <SelectField field="Field_70_45" selected="False" />
+            <SelectField field="Field_70_46" selected="False" />
+            <SelectField field="Field_70_47" selected="False" />
+            <SelectField field="Field_70_48" selected="False" />
+            <SelectField field="Field_70_49" selected="False" />
+            <SelectField field="Field_70_50" selected="False" />
+            <SelectField field="Field_70_51" selected="False" />
+            <SelectField field="Field_70_52" selected="False" />
+            <SelectField field="Field_70_53" selected="False" />
+            <SelectField field="Field_70_54" selected="False" />
+            <SelectField field="Field_70_55" selected="False" />
+            <SelectField field="Field_70_56" selected="False" />
+            <SelectField field="Field_70_57" selected="False" />
+            <SelectField field="Field_70_58" selected="False" />
+            <SelectField field="Field_70_59" selected="False" />
+            <SelectField field="Field_70_60" selected="False" />
+            <SelectField field="Field_70_61" selected="False" />
+            <SelectField field="Field_70_62" selected="False" />
+            <SelectField field="Field_70_63" selected="False" />
+            <SelectField field="Field_70_64" selected="False" />
+            <SelectField field="Field_70_65" selected="False" />
+            <SelectField field="Field_70_66" selected="False" />
+            <SelectField field="Field_70_67" selected="False" />
+            <SelectField field="Field_70_68" selected="False" />
+            <SelectField field="Field_70_69" selected="False" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="6" Connection="Output" />
+      <Destination ToolID="20" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="8" Connection="Output" />
+      <Destination ToolID="22" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="9" Connection="Output" />
+      <Destination ToolID="25" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="10" Connection="Output" />
+      <Destination ToolID="26" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="11" Connection="Output" />
+      <Destination ToolID="28" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="20" Connection="Output" />
+      <Destination ToolID="21" Connection="Targets" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="21" Connection="Output" />
+      <Destination ToolID="30" Connection="Input" />
+    </Connection>
+    <Connection name="#3">
+      <Origin ToolID="23" Connection="Output" />
+      <Destination ToolID="30" Connection="Input" />
+    </Connection>
+    <Connection name="#4">
+      <Origin ToolID="24" Connection="Output" />
+      <Destination ToolID="30" Connection="Input" />
+    </Connection>
+    <Connection name="#5">
+      <Origin ToolID="27" Connection="Output" />
+      <Destination ToolID="30" Connection="Input" />
+    </Connection>
+    <Connection name="#6">
+      <Origin ToolID="29" Connection="Output" />
+      <Destination ToolID="30" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="53" Connection="Output" />
+      <Destination ToolID="30" Connection="Input" />
+    </Connection>
+    <Connection name="#7">
+      <Origin ToolID="54" Connection="Output" />
+      <Destination ToolID="30" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="22" Connection="Output" />
+      <Destination ToolID="23" Connection="Targets" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="25" Connection="Output" />
+      <Destination ToolID="24" Connection="Targets" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="26" Connection="Output" />
+      <Destination ToolID="27" Connection="Targets" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="28" Connection="Output" />
+      <Destination ToolID="29" Connection="Targets" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="30" Connection="Output" />
+      <Destination ToolID="33" Connection="Input2" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="33" Connection="Output26" />
+      <Destination ToolID="36" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="36" Connection="Output" />
+      <Destination ToolID="38" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="38" Connection="Output" />
+      <Destination ToolID="40" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="40" Connection="Output" />
+      <Destination ToolID="41" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="40" Connection="Output" />
+      <Destination ToolID="44" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="41" Connection="Output" />
+      <Destination ToolID="44" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="44" Connection="Join" />
+      <Destination ToolID="46" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="46" Connection="Output" />
+      <Destination ToolID="47" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="47" Connection="Output" />
+      <Destination ToolID="48" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="48" Connection="Output" />
+      <Destination ToolID="49" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="49" Connection="Output" />
+      <Destination ToolID="57" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="57" Connection="Output" />
+      <Destination ToolID="58" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <RunWithE2 value="True" />
+    <DefaultTZ value="Local" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <IsTemplate value="False" />
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>STEP R3 1stqn</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="1c078ba9-2882-4227-90f4-c3e5696fcddc" />
+      <Telemetry>
+        <PreviousWorkflowId value="07e3514e-86a2-433b-a430-da6ea07d96cd" />
+        <OriginWorkflowId value="07e3514e-86a2-433b-a430-da6ea07d96cd" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="True" />
+    </Events>
+  </Properties>
+</AlteryxDocument>

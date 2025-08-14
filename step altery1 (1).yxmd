@@ -1,0 +1,440 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2025.1" RunE2="T">
+  <Nodes>
+    <Node ToolID="1">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="414" y="30" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="57">C:\Users\91984\Downloads\Datasets (2).zip|||Datasets/customer.csv</File>
+          <FormatSpecificOptions>
+            <HeaderRow>True</HeaderRow>
+            <AllowShareWrite>False</AllowShareWrite>
+            <FileNameEncoding>0</FileNameEncoding>
+            <ImportLine>1</ImportLine>
+            <FieldLen>254</FieldLen>
+            <IgnoreErrors>False</IgnoreErrors>
+            <SingleThreadRead>False</SingleThreadRead>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <Delimeter>,</Delimeter>
+            <QuoteRecordBreak>False</QuoteRecordBreak>
+            <FileFormatInner>0</FileFormatInner>
+            <LargeZipFiles>False</LargeZipFiles>
+            <CodePage>28591</CodePage>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Datasets (2).zip
+Query=Datasets/customer.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="customerid" size="254" source="File: C:\Users\91984\Downloads\Datasets (2).zip|||Datasets\customer.csv" type="V_String" />
+            <Field name="firstname" size="254" source="File: C:\Users\91984\Downloads\Datasets (2).zip|||Datasets\customer.csv" type="V_String" />
+            <Field name="lastname" size="254" source="File: C:\Users\91984\Downloads\Datasets (2).zip|||Datasets\customer.csv" type="V_String" />
+            <Field name="fullname" size="254" source="File: C:\Users\91984\Downloads\Datasets (2).zip|||Datasets\customer.csv" type="V_String" />
+            <Field name="streetaddress" size="254" source="File: C:\Users\91984\Downloads\Datasets (2).zip|||Datasets\customer.csv" type="V_String" />
+            <Field name="city" size="254" source="File: C:\Users\91984\Downloads\Datasets (2).zip|||Datasets\customer.csv" type="V_String" />
+            <Field name="state" size="254" source="File: C:\Users\91984\Downloads\Datasets (2).zip|||Datasets\customer.csv" type="V_String" />
+            <Field name="zipcode" size="254" source="File: C:\Users\91984\Downloads\Datasets (2).zip|||Datasets\customer.csv" type="V_String" />
+            <Field name="email" size="254" source="File: C:\Users\91984\Downloads\Datasets (2).zip|||Datasets\customer.csv" type="V_String" />
+            <Field name="phonenumber" size="254" source="File: C:\Users\91984\Downloads\Datasets (2).zip|||Datasets\customer.csv" type="V_String" />
+            <Field name="firstpurchasedate" size="254" source="File: C:\Users\91984\Downloads\Datasets (2).zip|||Datasets\customer.csv" type="V_String" />
+            <Field name="subscribedtoemaillist" size="254" source="File: C:\Users\91984\Downloads\Datasets (2).zip|||Datasets\customer.csv" type="V_String" />
+            <Field name="gender" size="254" source="File: C:\Users\91984\Downloads\Datasets (2).zip|||Datasets\customer.csv" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="2">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="102" y="186" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="57">C:\Users\91984\Downloads\Datasets (1).zip|||Datasets/transaction-1.csv</File>
+          <FormatSpecificOptions>
+            <HeaderRow>True</HeaderRow>
+            <AllowShareWrite>False</AllowShareWrite>
+            <FileNameEncoding>0</FileNameEncoding>
+            <ImportLine>1</ImportLine>
+            <FieldLen>254</FieldLen>
+            <IgnoreErrors>False</IgnoreErrors>
+            <SingleThreadRead>False</SingleThreadRead>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <Delimeter>|</Delimeter>
+            <QuoteRecordBreak>False</QuoteRecordBreak>
+            <FileFormatInner>0</FileFormatInner>
+            <LargeZipFiles>False</LargeZipFiles>
+            <CodePage>28591</CodePage>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Datasets (1).zip
+Query=Datasets/transaction-1.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="transactionid" size="254" source="File: C:\Users\91984\Downloads\Datasets (1).zip|||Datasets\transaction-1.csv" type="V_String" />
+            <Field name="creditcardnumber" size="254" source="File: C:\Users\91984\Downloads\Datasets (1).zip|||Datasets\transaction-1.csv" type="V_String" />
+            <Field name="customerid" size="254" source="File: C:\Users\91984\Downloads\Datasets (1).zip|||Datasets\transaction-1.csv" type="V_String" />
+            <Field name="transactiondate" size="254" source="File: C:\Users\91984\Downloads\Datasets (1).zip|||Datasets\transaction-1.csv" type="V_String" />
+            <Field name="creditcardtype" size="254" source="File: C:\Users\91984\Downloads\Datasets (1).zip|||Datasets\transaction-1.csv" type="V_String" />
+            <Field name="locationid" size="254" source="File: C:\Users\91984\Downloads\Datasets (1).zip|||Datasets\transaction-1.csv" type="V_String" />
+            <Field name="rootbeerid" size="254" source="File: C:\Users\91984\Downloads\Datasets (1).zip|||Datasets\transaction-1.csv" type="V_String" />
+            <Field name="purchaseprice" size="254" source="File: C:\Users\91984\Downloads\Datasets (1).zip|||Datasets\transaction-1.csv" type="V_String" />
+            <Field name="Transaction Amount" size="254" source="File: C:\Users\91984\Downloads\Datasets (1).zip|||Datasets\transaction-1.csv" type="V_String" />
+            <Field name="Credit Card Fee" size="254" source="File: C:\Users\91984\Downloads\Datasets (1).zip|||Datasets\transaction-1.csv" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="3">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="102" y="42" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="25">C:\Users\91984\Downloads\Datasets\Datasets\transaction-2.xlsx|||`Sheet1$`</File>
+          <FormatSpecificOptions>
+            <FirstRowData>False</FirstRowData>
+            <ImportLine>1</ImportLine>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>transaction-2.xlsx
+Query=`Sheet1$`</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="transactionid" size="255" source="File: C:\Users\91984\Downloads\Datasets\Datasets\transaction-2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="creditcardnumber" size="255" source="File: C:\Users\91984\Downloads\Datasets\Datasets\transaction-2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="customerid" source="File: C:\Users\91984\Downloads\Datasets\Datasets\transaction-2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="transactiondate" source="File: C:\Users\91984\Downloads\Datasets\Datasets\transaction-2.xlsx|||`Sheet1$`" type="Date" />
+            <Field name="creditcardtype" size="255" source="File: C:\Users\91984\Downloads\Datasets\Datasets\transaction-2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="locationid" size="255" source="File: C:\Users\91984\Downloads\Datasets\Datasets\transaction-2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="rootbeerid" source="File: C:\Users\91984\Downloads\Datasets\Datasets\transaction-2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="purchaseprice" size="255" source="File: C:\Users\91984\Downloads\Datasets\Datasets\transaction-2.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Transaction Amount" source="File: C:\Users\91984\Downloads\Datasets\Datasets\transaction-2.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Credit Card Fee" source="File: C:\Users\91984\Downloads\Datasets\Datasets\transaction-2.xlsx|||`Sheet1$`" type="Double" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="4">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+        <Position x="234" y="138" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <AutoResetMode>ByName</AutoResetMode>
+          <MultiMetaInfo>
+            <MetaInfo name="#1">
+              <RecordInfo>
+                <Field name="transactionid" size="255" source="File: C:\Users\91984\Downloads\Datasets\Datasets\transaction-2.xlsx|||`Sheet1$`" type="V_String" column="1" />
+                <Field name="creditcardnumber" size="255" source="File: C:\Users\91984\Downloads\Datasets\Datasets\transaction-2.xlsx|||`Sheet1$`" type="V_String" column="2" />
+                <Field name="customerid" source="File: C:\Users\91984\Downloads\Datasets\Datasets\transaction-2.xlsx|||`Sheet1$`" type="Double" column="3" />
+                <Field name="transactiondate" source="File: C:\Users\91984\Downloads\Datasets\Datasets\transaction-2.xlsx|||`Sheet1$`" type="Date" column="4" />
+                <Field name="creditcardtype" size="255" source="File: C:\Users\91984\Downloads\Datasets\Datasets\transaction-2.xlsx|||`Sheet1$`" type="V_String" column="5" />
+                <Field name="locationid" size="255" source="File: C:\Users\91984\Downloads\Datasets\Datasets\transaction-2.xlsx|||`Sheet1$`" type="V_String" column="6" />
+                <Field name="rootbeerid" source="File: C:\Users\91984\Downloads\Datasets\Datasets\transaction-2.xlsx|||`Sheet1$`" type="Double" column="7" />
+                <Field name="purchaseprice" size="255" source="File: C:\Users\91984\Downloads\Datasets\Datasets\transaction-2.xlsx|||`Sheet1$`" type="V_String" column="8" />
+                <Field name="Transaction Amount" source="File: C:\Users\91984\Downloads\Datasets\Datasets\transaction-2.xlsx|||`Sheet1$`" type="Double" column="9" />
+                <Field name="Credit Card Fee" source="File: C:\Users\91984\Downloads\Datasets\Datasets\transaction-2.xlsx|||`Sheet1$`" type="Double" column="10" />
+              </RecordInfo>
+            </MetaInfo>
+            <MetaInfo name="#2">
+              <RecordInfo>
+                <Field name="transactionid" size="254" source="File: C:\Users\91984\Downloads\Datasets (1).zip|||Datasets\transaction-1.csv" type="V_String" column="1" />
+                <Field name="creditcardnumber" size="254" source="File: C:\Users\91984\Downloads\Datasets (1).zip|||Datasets\transaction-1.csv" type="V_String" column="2" />
+                <Field name="customerid" size="254" source="File: C:\Users\91984\Downloads\Datasets (1).zip|||Datasets\transaction-1.csv" type="V_String" column="3" />
+                <Field name="transactiondate" size="254" source="File: C:\Users\91984\Downloads\Datasets (1).zip|||Datasets\transaction-1.csv" type="V_String" column="4" />
+                <Field name="creditcardtype" size="254" source="File: C:\Users\91984\Downloads\Datasets (1).zip|||Datasets\transaction-1.csv" type="V_String" column="5" />
+                <Field name="locationid" size="254" source="File: C:\Users\91984\Downloads\Datasets (1).zip|||Datasets\transaction-1.csv" type="V_String" column="6" />
+                <Field name="rootbeerid" size="254" source="File: C:\Users\91984\Downloads\Datasets (1).zip|||Datasets\transaction-1.csv" type="V_String" column="7" />
+                <Field name="purchaseprice" size="254" source="File: C:\Users\91984\Downloads\Datasets (1).zip|||Datasets\transaction-1.csv" type="V_String" column="8" />
+                <Field name="Transaction Amount" size="254" source="File: C:\Users\91984\Downloads\Datasets (1).zip|||Datasets\transaction-1.csv" type="V_String" column="9" />
+                <Field name="Credit Card Fee" size="254" source="File: C:\Users\91984\Downloads\Datasets (1).zip|||Datasets\transaction-1.csv" type="V_String" column="10" />
+              </RecordInfo>
+            </MetaInfo>
+          </MultiMetaInfo>
+          <ByName_ErrorMode>Warning</ByName_ErrorMode>
+          <ByName_OutputMode>All</ByName_OutputMode>
+          <Mode>ManualDelayed</Mode>
+          <SetOutputOrder value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+    </Node>
+    <Node ToolID="5">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="402" y="162" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Transaction Amount" selected="True" rename="Amount" type="FixedDecimal" size="19.2" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="6">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DateTime.DateTime">
+        <Position x="594" y="102" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <IsFrom value="False" />
+          <InputFieldName>firstpurchasedate</InputFieldName>
+          <Language>English</Language>
+          <Format>MM/dd/yyyy</Format>
+          <OutputFieldName>PurchaseDate</OutputFieldName>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Convert firstpurchasedate From:
+MM/dd/yyyy</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDateTime" />
+    </Node>
+    <Node ToolID="7">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="738" y="102" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="firstpurchasedate" selected="False" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="8">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="858" y="90" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="DateTimeMonth([PurchaseDate])" field="purchase month" size="1073741823" type="V_WString" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[purchase month = DateTimeMonth([PurchaseDate])
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="9">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="474" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="customerid" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="customerid" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_customerid" selected="False" rename="Right_customerid" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="10">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="774" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="IF [purchasemonth] = &quot;1&quot; THEN &quot;January&quot;&#xA;ELSEIF [purchasemonth] = &quot;2&quot; THEN &quot;February&quot;&#xA;ELSEIF [purchasemonth] = &quot;3&quot; THEN &quot;March&quot;&#xA;ELSEIF [purchasemonth] = &quot;4&quot; THEN &quot;April&quot;&#xA;ELSEIF [purchasemonth] = &quot;5&quot; THEN &quot;May&quot;&#xA;ELSEIF [purchasemonth] = &quot;6&quot; THEN &quot;June&quot;&#xA;ELSEIF [purchasemonth] = &quot;7&quot; THEN &quot;July&quot;&#xA;ELSEIF [purchasemonth] = &quot;8&quot; THEN &quot;August&quot;&#xA;ELSEIF [purchasemonth] = &quot;9&quot; THEN &quot;September&quot;&#xA;ELSEIF [purchasemonth] = &quot;10&quot; THEN &quot;October&quot;&#xA;ELSEIF [purchasemonth] = &quot;11&quot; THEN &quot;November&quot;&#xA;ELSEIF [purchasemonth] = &quot;12&quot; THEN &quot;December&quot;&#xA;ELSE &quot;Invalid Month&quot;&#xA;ENDIF" field="month name" size="1073741823" type="V_WString" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>month name = IF [purchasemonth] = "1" THEN "January"
+ELSEIF [purchasemonth] = "2...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="11">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="606" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="purchase month" selected="True" rename="purchasemonth" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="6" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="2" Connection="Output" />
+      <Destination ToolID="4" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="3" Connection="Output" />
+      <Destination ToolID="4" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="4" Connection="Output" />
+      <Destination ToolID="5" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="5" Connection="Output" />
+      <Destination ToolID="9" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="8" Connection="Output" />
+      <Destination ToolID="9" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="6" Connection="Output" />
+      <Destination ToolID="7" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="7" Connection="Output" />
+      <Destination ToolID="8" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="9" Connection="Join" />
+      <Destination ToolID="11" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="11" Connection="Output" />
+      <Destination ToolID="10" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <RunWithE2 value="True" />
+    <DefaultTZ value="Local" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <IsTemplate value="False" />
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>step altery1</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="ed30efca-7d3b-422b-b6a8-7bfbc6b0efa5" />
+      <Telemetry>
+        <PreviousWorkflowId value="a1d35e9d-8ee0-4dfd-a4c4-da03daa787f3" />
+        <OriginWorkflowId value="a1d35e9d-8ee0-4dfd-a4c4-da03daa787f3" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="True" />
+    </Events>
+  </Properties>
+</AlteryxDocument>
